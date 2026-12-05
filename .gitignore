@@ -20,3 +20,9 @@ yarn-error.log
 .env
 /vendor
 /node_modules
+
+.env
+.env.*
+!.env.example
+/vendor
+/node_modules
